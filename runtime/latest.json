@@ -1,84 +1,50 @@
 {
-  "generated_at_utc": "2026-12-07T03:39:11.890213+00:00",
-  "status": "ok",
+  "generated_at_utc": "2026-12-07T15:50:17.057173+00:00",
+  "status": "failed",
   "cities": {
     "Karachi": {
-      "status": "ready",
-      "icao": "OPKC",
-      "observation_utc": "2026-12-07T03:00:00+00:00",
-      "target_utc": "2026-12-08T03:00:00+00:00",
-      "observed_temperature_c": 19.0,
-      "baseline_c": 19.0,
-      "metar": "METAR OPKC 070300Z 00000KT 1300 FU SCT090 19/14 Q1016 TEMPO 1000 FU",
-      "jma_fields": 10,
-      "observation_source": "AWC METAR API; automatic pipeline",
-      "quality_status": "review required",
-      "quality": {
-        "rows_before": 16,
-        "rows_after": 16,
-        "duplicates_removed": 0,
-        "values_filled": 0,
-        "weather_flags_total": 0,
-        "missing_values_after": 0
-      },
-      "prediction_c": 20.020619843527193,
-      "model_sha256": "db4d74e7c92efbc57c8e4b844e5f621d68287640f202ac63241fc4e99095585e"
+      "status": "unavailable",
+      "error": "No valid exact-hour station report from the last four hours."
     },
     "Lahore": {
-      "status": "ready",
-      "icao": "OPLA",
-      "observation_utc": "2026-12-07T03:00:00+00:00",
-      "target_utc": "2026-12-08T03:00:00+00:00",
-      "observed_temperature_c": 11.0,
-      "baseline_c": 11.0,
-      "metar": "METAR OPLA 070300Z 34005KT 1000 R36/1400N R18/P2000 BR SCT100 11/08 Q1016 BECMG 1500 FU RMK RMID/P2000 QFE990 30.02",
-      "jma_fields": 10,
-      "observation_source": "AWC METAR API; automatic pipeline",
-      "quality_status": "review required",
-      "quality": {
-        "rows_before": 16,
-        "rows_after": 16,
-        "duplicates_removed": 0,
-        "values_filled": 0,
-        "weather_flags_total": 0,
-        "missing_values_after": 0
-      },
-      "prediction_c": 11.28728638296206,
-      "model_sha256": "db4d74e7c92efbc57c8e4b844e5f621d68287640f202ac63241fc4e99095585e"
+      "status": "unavailable",
+      "error": "No valid exact-hour station report from the last four hours."
     },
     "Multan": {
-      "status": "ready",
-      "icao": "OPMT",
-      "observation_utc": "2026-12-07T03:00:00+00:00",
-      "target_utc": "2026-12-08T03:00:00+00:00",
-      "observed_temperature_c": 12.0,
-      "baseline_c": 12.0,
-      "metar": "METAR OPMT 070300Z 00000KT 0500 FG BKN100 12/11 Q1016 TEMPO 0600",
-      "jma_fields": 10,
-      "observation_source": "AWC METAR API; automatic pipeline",
-      "quality_status": "review required",
-      "quality": {
-        "rows_before": 16,
-        "rows_after": 16,
-        "duplicates_removed": 0,
-        "values_filled": 0,
-        "weather_flags_total": 0,
-        "missing_values_after": 0
-      },
-      "prediction_c": 11.93445716052638,
-      "model_sha256": "db4d74e7c92efbc57c8e4b844e5f621d68287640f202ac63241fc4e99095585e"
+      "status": "unavailable",
+      "error": "No valid exact-hour station report from the last four hours."
     }
   },
-  "errors": [],
-  "elapsed_seconds": 5.382952652,
+  "errors": [
+    {
+      "stage": "METAR acquisition",
+      "error": "HTTP Error 504: Gateway Time-out"
+    },
+    {
+      "city": "Karachi",
+      "stage": "city pipeline",
+      "error": "No valid exact-hour station report from the last four hours."
+    },
+    {
+      "city": "Lahore",
+      "stage": "city pipeline",
+      "error": "No valid exact-hour station report from the last four hours."
+    },
+    {
+      "city": "Multan",
+      "stage": "city pipeline",
+      "error": "No valid exact-hour station report from the last four hours."
+    }
+  ],
+  "elapsed_seconds": 20.123765307999975,
   "model_retrained": false,
   "scheduler": "GitHub Actions hourly, at minute 17 UTC; delays possible",
   "raw_cleaned_processed_evidence": "GitHub Actions run artifact",
   "scheduler_evidence": "GitHub Actions; no historical Prefect export supplied",
-  "quality_status": "review required",
+  "quality_status": "unavailable",
   "data_quality_agent": "original source, fingerprint verified",
   "insight_agent": "original source with trusted document retrieval and citations",
-  "run_url": "https://github.com/waleedirfan2006-arch/Heat-Shift-/actions/runs/47743803551",
+  "run_url": "https://github.com/waleedirfan2006-arch/Heat-Shift-/actions/runs/47858806991",
   "last_successful_run": {
     "finished_at_utc": "2026-12-07T03:39:11.890213+00:00",
     "run_url": "https://github.com/waleedirfan2006-arch/Heat-Shift-/actions/runs/47743803551",
