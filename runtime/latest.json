@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2026-12-18T14:07:10.058215+00:00",
+  "generated_at_utc": "2026-12-18T19:04:35.515796+00:00",
   "status": "ok",
   "cities": {
     "Karachi": {
       "status": "ready",
       "icao": "OPKC",
-      "observation_utc": "2026-12-18T14:00:00+00:00",
-      "target_utc": "2026-12-19T14:00:00+00:00",
-      "observed_temperature_c": 22.0,
-      "baseline_c": 22.0,
-      "metar": "METAR OPKC 181400Z 24005KT 3000 HZ NSC 22/07 Q1018 NOSIG",
+      "observation_utc": "2026-12-18T19:00:00+00:00",
+      "target_utc": "2026-12-19T19:00:00+00:00",
+      "observed_temperature_c": 16.0,
+      "baseline_c": 16.0,
+      "metar": "METAR OPKC 181900Z 06004KT 3000 HZ NSC 16/09 Q1019 NOSIG",
       "jma_fields": 10,
       "observation_source": "AWC METAR API; automatic pipeline",
       "quality_status": "review required",
@@ -21,17 +21,17 @@
         "weather_flags_total": 0,
         "missing_values_after": 0
       },
-      "prediction_c": 23.025215286873564,
+      "prediction_c": 16.88607023809356,
       "model_sha256": "db4d74e7c92efbc57c8e4b844e5f621d68287640f202ac63241fc4e99095585e"
     },
     "Lahore": {
       "status": "ready",
       "icao": "OPLA",
-      "observation_utc": "2026-12-18T14:00:00+00:00",
-      "target_utc": "2026-12-19T14:00:00+00:00",
-      "observed_temperature_c": 14.0,
-      "baseline_c": 14.0,
-      "metar": "METAR OPLA 181400Z 26002KT 4000 FU FEW040 SCT100 14/07 Q1020 NOSIG RMK QFE994 A30.12",
+      "observation_utc": "2026-12-18T19:00:00+00:00",
+      "target_utc": "2026-12-19T19:00:00+00:00",
+      "observed_temperature_c": 12.0,
+      "baseline_c": 12.0,
+      "metar": "METAR OPLA 181900Z 00000KT 4000 FU SCT040 SCT100 12/07 Q1021 NOSIG RMK QFE995 A30.15",
       "jma_fields": 10,
       "observation_source": "AWC METAR API; automatic pipeline",
       "quality_status": "review required",
@@ -43,17 +43,17 @@
         "weather_flags_total": 0,
         "missing_values_after": 0
       },
-      "prediction_c": 15.714572546409462,
+      "prediction_c": 12.429886592351307,
       "model_sha256": "db4d74e7c92efbc57c8e4b844e5f621d68287640f202ac63241fc4e99095585e"
     },
     "Multan": {
       "status": "ready",
       "icao": "OPMT",
-      "observation_utc": "2026-12-18T14:00:00+00:00",
-      "target_utc": "2026-12-19T14:00:00+00:00",
-      "observed_temperature_c": 16.0,
-      "baseline_c": 16.0,
-      "metar": "METAR OPMT 181400Z 00000KT 3500 FU FEW100 16/09 Q1018 TEMPO 4000",
+      "observation_utc": "2026-12-18T19:00:00+00:00",
+      "target_utc": "2026-12-19T19:00:00+00:00",
+      "observed_temperature_c": 13.0,
+      "baseline_c": 13.0,
+      "metar": "METAR OPMT 181900Z 00000KT 3000 FU SCT100 13/09 Q1019 NOSIG",
       "jma_fields": 10,
       "observation_source": "AWC METAR API; automatic pipeline",
       "quality_status": "review required",
@@ -65,12 +65,12 @@
         "weather_flags_total": 0,
         "missing_values_after": 0
       },
-      "prediction_c": 15.810312111317318,
+      "prediction_c": 13.201381462230955,
       "model_sha256": "db4d74e7c92efbc57c8e4b844e5f621d68287640f202ac63241fc4e99095585e"
     }
   },
   "errors": [],
-  "elapsed_seconds": 1.9135554910000039,
+  "elapsed_seconds": 4.234320691000008,
   "model_retrained": false,
   "scheduler": "GitHub Actions hourly, at minute 17 UTC; delays possible",
   "raw_cleaned_processed_evidence": "GitHub Actions run artifact",
@@ -78,11 +78,11 @@
   "quality_status": "review required",
   "data_quality_agent": "original source, fingerprint verified",
   "insight_agent": "original source with trusted document retrieval and citations",
-  "run_url": "https://github.com/waleedirfan2006-arch/Heat-Shift-/actions/runs/50311670029",
+  "run_url": "https://github.com/waleedirfan2006-arch/Heat-Shift-/actions/runs/50367224026",
   "last_successful_run": {
-    "finished_at_utc": "2026-12-18T14:07:10.058215+00:00",
-    "run_url": "https://github.com/waleedirfan2006-arch/Heat-Shift-/actions/runs/50311670029",
-    "run_id": "50311670029"
+    "finished_at_utc": "2026-12-18T19:04:35.515796+00:00",
+    "run_url": "https://github.com/waleedirfan2006-arch/Heat-Shift-/actions/runs/50367224026",
+    "run_id": "50367224026"
   },
   "publication_branch": "heatshift-runtime"
 }
